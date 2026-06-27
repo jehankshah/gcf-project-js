@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gym Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Gym Management System</h1>
+
+    <div class="form">
+
+        <input type="text" id="memberName" placeholder="Member Name">
+
+        <input type="text" id="trainer" placeholder="Trainer">
+
+        <select id="duration">
+            <option value="">Duration</option>
+            <option>1 Month</option>
+            <option>3 Months</option>
+            <option>6 Months</option>
+            <option>12 Months</option>
+        </select>
+
+        <select id="fees">
+            <option value="">Fees Status</option>
+            <option>Paid</option>
+            <option>Unpaid</option>
+        </select>
+
+        <button onclick="saveMember()">Save Member</button>
+
+    </div>
+
+    <div class="topBar">
+
+        <input type="text" id="search" placeholder="Search Member" onkeyup="displayMembers()">
+
+        <select id="sort" onchange="displayMembers()">
+            <option value="">Sort</option>
+            <option value="name">Name</option>
+        </select>
+
+    </div>
+
+    <p>Total Members: <span id="count">0</span></p>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Name</th>
+                <th>Trainer</th>
+                <th>Duration</th>
+                <th>Fees</th>
+                <th>Actions</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="tableBody">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
